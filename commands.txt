@@ -1,0 +1,12 @@
+git checkout -b home_work_25
+git add .
+git commit -m "Add MoneyReceiver interface for payment acceptors"
+git commit -m "Implement MoneyReceiver in CoinAcceptor with console input"
+git commit -m "Add CardAcceptor asking for card number and one-time password"
+git commit -m "Use MoneyReceiver interface in AppRunner and allow switching payment method"
+git add commands.txt
+git commit -m "Add git commands history in commands.txt"
+git checkout master
+git merge home_work_25
+git push origin master
+git push origin home_work_25
